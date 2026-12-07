@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Tabs",
+    "description": "Browser-style conversation tabs above the chat panel.",
+    "detail": "meta/detail.md"
+  }
+}
